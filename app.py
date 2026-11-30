@@ -36,14 +36,9 @@ EXAMPLES = {
         "Lactic acid": ("CC(O)C(=O)O", "An alpha-hydroxy carboxylic acid."),
 
     "Paracetamol": (
-        "CC(=O)NC1=CC=C(C=C1)O",
-        "An analgesic and antipyretic used for pain and fever."
-    ),
+        "CC(=O)NC1=CC=C(C=C1)O", "An analgesic and antipyretic used for pain and fever."),
 
-    "PAN 40 (Pantoprazole)": (
-        "COC1=C(C(=NC=C1)CS(=O)C2=NC3=C(N2)C=C(C=C3)OC(F)F)OC",
-        "Pantoprazole, a proton-pump inhibitor."
-    )
+    "PAN 40 (Pantoprazole)": ("COC1=C(C(=NC=C1)CS(=O)C2=NC3=C(N2)C=C(C=C3)OC(F)F)OC", "Pantoprazole, a proton-pump inhibitor."),
 
 }
 
