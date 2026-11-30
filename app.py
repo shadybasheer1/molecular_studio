@@ -33,6 +33,18 @@ EXAMPLES = {
     "Aspirin": ("CC(=O)Oc1ccccc1C(=O)O", "Acetylsalicylic acid, containing ester and carboxylic-acid groups."),
     "Glucose": ("C(C1C(C(C(C(O1)O)O)O)O)O", "A six-carbon sugar represented here as a cyclic structure."),
     "Lactic acid": ("CC(O)C(=O)O", "An alpha-hydroxy carboxylic acid.")
+        "Lactic acid": ("CC(O)C(=O)O", "An alpha-hydroxy carboxylic acid."),
+
+    "Paracetamol": (
+        "CC(=O)NC1=CC=C(C=C1)O",
+        "An analgesic and antipyretic used for pain and fever."
+    ),
+
+    "PAN 40 (Pantoprazole)": (
+        "COC1=C(C(=NC=C1)CS(=O)C2=NC3=C(N2)C=C(C=C3)OC(F)F)OC",
+        "Pantoprazole, a proton-pump inhibitor."
+    )
+
 }
 
 st.set_page_config(page_title=APP_TITLE, page_icon="🧪", layout="wide")
