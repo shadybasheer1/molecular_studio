@@ -273,6 +273,21 @@ def make_pdf(mol, smiles, canonical, formula, props, bond_note, student_name, re
     buffer.seek(0)
     return buffer.getvalue()
 
+def render_brand_footer():
+    st.markdown("""
+    <div style="
+        text-align: center;
+        padding: 15px 10px;
+        margin-top: 32px;
+        border-top: 1px solid rgba(128, 160, 190, 0.25);
+        color: #9aaabd;
+        font-size: 13px;
+        letter-spacing: 0.3px;
+    ">
+        Powered by <strong style="color: #78d9e8;">Shady Basheer</strong>
+    </div>
+    """, unsafe_allow_html=True)
+
 with st.sidebar:
     st.header("Molecule input")
     selected_example = st.selectbox("Choose an example molecule", ["Custom SMILES"] + list(EXAMPLES.keys()))
@@ -312,6 +327,7 @@ if result is None:
             st.markdown(f"### {name}")
             st.code(smi, language=None)
             st.caption(desc)
+    render_brand_footer()
     st.stop()
 
 mol = result["mol"]
@@ -379,3 +395,5 @@ with tab4:
                            data=st.session_state.pdf_bytes,
                            file_name="molecular_analysis_report.pdf",
                            mime="application/pdf")
+
+render_brand_footer()
