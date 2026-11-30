@@ -17,6 +17,8 @@ examples = {
     "Aspirin": "CC(=O)Oc1ccccc1C(=O)O",
     "Glucose": "C(C1C(C(C(C(O1)O)O)O)O)O",
     "Lactic acid": "CC(O)C(=O)O",
+    "Paracetamol": "CC(=O)NC1=CC=C(C=C1)O",
+    "PAN 40 (Pantoprazole)": "COC1=C(C(=NC=C1)CS(=O)C2=NC3=C(N2)C=C(C=C3)OC(F)F)OC",
 }
 for name, smiles in examples.items():
     mol = Chem.MolFromSmiles(smiles)
